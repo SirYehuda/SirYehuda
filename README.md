@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi there I am The maker of the web dev mcp and more 
+
+
+ How to reach me: yehuda770@proton.me Github
 
 <!--
 **SirYehuda/SirYehuda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
