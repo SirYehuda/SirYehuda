@@ -2,7 +2,7 @@
 
 
  How to reach me: yehuda770@proton.me Github
-
+ I’m currently working on web dev mcp and Spruce
 <!--
 **SirYehuda/SirYehuda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
