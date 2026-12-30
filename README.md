@@ -30,9 +30,6 @@ Gives any MCP client pine's file, search and shell tools, plus `pine_ask` to han
 claude mcp add pine -- npx -y pine-mcp
 ```
 
-### [BUA Dive](https://github.com/SirYehuda/BUA-Dive-MAC-INTEL) — computer-use agent
-An ultra-fast computer-use agent in Rust. Speak while it works, change your mind mid-task. Uses your existing subscriptions.
-
 ## Get in touch
 
 - Email: **yehuda770@proton.me**
