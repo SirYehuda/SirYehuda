@@ -1,6 +1,6 @@
 # SirYehuda
 
-not https://www.youtube.com/@siryehuda7110 
+not youtube siryehuda7110 
 
 I build small, fast, local-first Mac tools and AI agents — in Rust, Swift and TypeScript And More.
 
